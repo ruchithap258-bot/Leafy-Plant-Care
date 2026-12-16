@@ -1,0 +1,222 @@
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f7f0;
+    color: #263b2c;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: #245c3a;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 16px;
+    color: #e1f0df;
+}
+
+/* MAIN CONTENT */
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 25px auto;
+}
+
+/* COMMON SECTION DESIGN */
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+section h2 {
+    color: #245c3a;
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+section p {
+    margin-bottom: 10px;
+}
+
+/* WELCOME SECTION */
+.welcome {
+    background: #e0efdf;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.welcome h2 {
+    font-size: 28px;
+}
+
+/* INPUTS */
+input[type="text"],
+input[type="file"] {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border: 1px solid #cbd9ca;
+    border-radius: 8px;
+    background: #fbfdfb;
+    font-size: 15px;
+}
+
+/* BUTTONS */
+button {
+    background: #34764b;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #245c3a;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* PLANT CARE CARDS */
+.care-card {
+    background: #f3f8f1;
+    border-left: 5px solid #68a477;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+.care-card h3 {
+    color: #34764b;
+    margin-bottom: 8px;
+}
+
+/* PLANT LIST */
+#plantList,
+#reminderList,
+#scanResult {
+    margin-top: 15px;
+}
+
+.plant-item {
+    background: #edf6ec;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+/* REMINDERS */
+.reminders {
+    border-top: 4px solid #68a477;
+}
+
+/* ALARM SECTION */
+.alarm {
+    text-align: center;
+    background: #fff8e8;
+    border: 1px solid #f0dfb5;
+}
+
+.alarm h2 {
+    color: #a66a16;
+}
+
+#stopAlarmButton {
+    background: #c64b42;
+    margin-top: 10px;
+}
+
+#stopAlarmButton:hover {
+    background: #a93630;
+}
+
+/* NOTIFICATIONS */
+.notifications {
+    text-align: center;
+    background: #eaf3e9;
+}
+
+#notificationStatus {
+    margin-top: 12px;
+    color: #245c3a;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background: #245c3a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    section h2 {
+        font-size: 20px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+.scanner-buttons {
+    margin: 20px 0;
+}
+
+.camera-button {
+    display: inline-block;
+    background: #34764b;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.camera-button:hover {
+    background: #245c3a;
+}

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Leafy - Plant Care Companion</title>
+
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🌱 Leafy</h1>
+        <p>Your little plant care companion</p>
+    </header>
+
+    <main>
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+            <h2>Welcome to Leafy! 🌿</h2>
+            <p>Keep your plants healthy and happy.</p>
+            <p>Let's take care of your green friends!</p>
+        </section>
+
+        <!-- Plant Scanner -->
+        <section class="scanner">
+            <h2>📸 Identify Your Plant</h2>
+            <p>Take a photo or upload a plant image.</p>
+
+            <div class="scanner-buttons">
+
+    <label for="plantImage" class="camera-button">
+        📸 Scan Using Camera
+    </label>
+
+    <input
+        type="file"
+        id="plantImage"
+        accept="image/*"
+        capture="environment"
+    >
+
+</div>
+
+            <button id="scanButton">Identify Plant</button>
+
+            <div id="scanResult">
+                <p>Your plant information will appear here.</p>
+            </div>
+        </section>
+
+        <!-- Plant Care Information -->
+        <section class="plant-info">
+            <h2>🌿 Plant Care Guide</h2>
+
+            <div class="care-card">
+                <h3>💧 Watering</h3>
+                <p id="wateringInfo">
+                    Watering requirements will appear here.
+                </p>
+            </div>
+
+            <div class="care-card">
+                <h3>☀️ Sunlight</h3>
+                <p id="sunlightInfo">
+                    Sunlight requirements will appear here.
+                </p>
+            </div>
+
+            <div class="care-card">
+                <h3>🌱 Fertiliser</h3>
+                <p id="fertilizerInfo">
+                    Fertiliser recommendations will appear here.
+                </p>
+            </div>
+
+            <div class="care-card">
+                <h3>🦠 Possible Diseases</h3>
+                <p id="diseaseInfo">
+                    Possible plant diseases will appear here.
+                </p>
+            </div>
+        </section>
+
+        <!-- Add Plant -->
+        <section class="add-plant">
+            <h2>🪴 Add Your Plant</h2>
+
+            <input
+                type="text"
+                id="plantName"
+                placeholder="Enter plant name"
+            >
+
+            <button id="addPlantButton">Add Plant</button>
+
+            <div id="plantList">
+                <p>No plants added yet.</p>
+            </div>
+        </section>
+
+        <!-- Reminders -->
+        <section class="reminders">
+            <h2>🔔 Plant Care Reminders</h2>
+
+            <p id="nextReminder">
+                Your next plant care reminder will appear here.
+            </p>
+
+            <div id="reminderList">
+            </div>
+        </section>
+
+
+
+        <!-- Notifications -->
+        <section class="notifications">
+            <h2>📲 Stay Updated</h2>
+
+        <p>Enable notifications to receive watering reminders.</p>
+            <button id="enableNotifications">
+                Enable Notifications
+            </button>
+
+            <p id="notificationStatus"></p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Made with 💚 for plant lovers</p>
+        <p>©️ 2026 Leafy Plant Care</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
