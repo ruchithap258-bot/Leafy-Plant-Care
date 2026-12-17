@@ -420,7 +420,7 @@ document.getElementById("scanButton").addEventListener(
 
         try {
             const response = await fetch(
-                "http://localhost:3000/api/identify",
+                "https://leafy-plant-care-lake.vercel.app/api/identify",
                 {
                     method: "POST",
                     body: formData
